@@ -1,0 +1,21 @@
+{
+  "name": "mobile-appium-framework",
+  "version": "1.0.0",
+  "description": "Cross-platform iOS & Android automation framework built with Appium 2, WebdriverIO, and TypeScript.",
+  "private": true,
+  "scripts": {
+    "test:android": "PLATFORM=android wdio run ./wdio.conf.ts",
+    "test:ios": "PLATFORM=ios wdio run ./wdio.conf.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@wdio/allure-reporter": "^9.4.0",
+    "@wdio/cli": "^9.4.0",
+    "@wdio/local-runner": "^9.4.0",
+    "@wdio/mocha-framework": "^9.4.0",
+    "@wdio/spec-reporter": "^9.4.0",
+    "appium": "^2.13.1",
+    "typescript": "^5.7.2"
+  }
+}
